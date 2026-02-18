@@ -1,0 +1,16 @@
+{
+  "name": "real-estate-management-system",
+  "version": "1.0.0",
+  "description": "نظام إدارة العقارات والإيجارات الذكي",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "prod": "NODE_ENV=production cd backend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
